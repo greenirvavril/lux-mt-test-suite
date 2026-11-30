@@ -6312,7 +6312,7 @@
       "phenomenon": "Cleft sentence",
       "positive_regex": "It was Lisa who|Lisa was the one who",
       "positive_tokens": [],
-      "source_sentence": "Et war d'Lisa, déi ze spéit koum."
+      "source_sentence": "Et war d'Lisa, dat ze spéit koum."
     },
     {
       "category": "Subordination",
